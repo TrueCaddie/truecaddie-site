@@ -83,6 +83,7 @@ a { color: var(--gold); }
 .site-nav {
   display: flex;
   align-items: center;
+  flex-wrap: wrap;
   gap: 8px 18px;
   margin-left: auto;
 }
@@ -93,6 +94,7 @@ a { color: var(--gold); }
   font-size: 15px;
   font-weight: 600;
   padding: 8px 0;
+  white-space: nowrap;
 }
 
 .site-nav a:hover,
@@ -643,6 +645,10 @@ main.prose { max-width: 740px; padding-top: 28px; }
   .hero-demo .phone { width: min(270px, 72vw); }
 
   .sample { font-size: 16px; padding: 10px 14px; }
+}
+
+@media (max-width: 374px) {
+  .site-nav { gap: 2px 10px; }
 }
 
 @media (max-width: 760px) {
